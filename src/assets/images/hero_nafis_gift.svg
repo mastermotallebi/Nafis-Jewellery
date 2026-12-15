@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="giftBg" cx="70%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#2c241b" />
+      <stop offset="100%" stop-color="#0d0c0b" />
+    </linearGradient>
+    <linearGradient id="boxLid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23201d" />
+      <stop offset="100%" stop-color="#11100e" />
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e3b3" />
+      <stop offset="50%" stop-color="#c99c47" />
+      <stop offset="100%" stop-color="#8b6421" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#giftBg)" />
+  <circle cx="835" cy="335" r="260" fill="#d4aa57" opacity="0.11" />
+
+  <!-- Open Velvet Box Base -->
+  <rect x="650" y="340" width="370" height="190" rx="22" fill="url(#boxLid)" stroke="url(#goldTrim)" stroke-width="2.5" />
+  <rect x="676" y="362" width="318" height="146" rx="14" fill="#f7f2e9" />
+
+  <!-- Open Lid -->
+  <path d="M660 335 L685 170 C688 156, 700 146, 715 146 L955 146 C970 146, 982 156, 985 170 L1010 335 Z" fill="#181614" stroke="url(#goldTrim)" stroke-width="2" />
+
+  <!-- Necklace Inside Box -->
+  <path d="M775 215 C790 295, 880 295, 895 215" stroke="url(#goldTrim)" stroke-width="4" fill="none" />
+  <circle cx="835" cy="278" r="14" fill="url(#goldTrim)" />
+  <circle cx="835" cy="278" r="7" fill="#ffffff" />
+
+  <!-- Pair of Studs on Velvet Pad -->
+  <circle cx="760" cy="435" r="16" fill="url(#goldTrim)" />
+  <circle cx="760" cy="435" r="8" fill="#ffffff" />
+  <circle cx="910" cy="435" r="16" fill="url(#goldTrim)" />
+  <circle cx="910" cy="435" r="8" fill="#ffffff" />
+
+  <!-- Ring in Center Slot -->
+  <ellipse cx="835" cy="435" rx="26" ry="26" stroke="url(#goldTrim)" stroke-width="7" fill="none" />
+  <polygon points="835,400 845,410 835,420 825,410" fill="#ffffff" stroke="#c99c47" stroke-width="1.5" />
+</svg>

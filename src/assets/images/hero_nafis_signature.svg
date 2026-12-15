@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="68%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#3a2c16" />
+      <stop offset="48%" stop-color="#171411" />
+      <stop offset="100%" stop-color="#0b0a09" />
+    </radialGradient>
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e3b5" />
+      <stop offset="30%" stop-color="#d4af5f" />
+      <stop offset="65%" stop-color="#a87c2d" />
+      <stop offset="100%" stop-color="#f3d99b" />
+    </linearGradient>
+    <linearGradient id="goldBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#faecc6" />
+      <stop offset="45%" stop-color="#c99b44" />
+      <stop offset="100%" stop-color="#7c591c" />
+    </linearGradient>
+    <linearGradient id="diamondTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e5edf7" />
+      <stop offset="100%" stop-color="#b7c6db" />
+    </linearGradient>
+    <linearGradient id="pedestal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2620" />
+      <stop offset="100%" stop-color="#14110e" />
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d58c" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#f5d58c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGlow)" />
+  <circle cx="810" cy="300" r="290" fill="url(#spot)" />
+
+  <!-- Subtle Architectural Arcs -->
+  <path d="M560 675 C560 390, 1060 390, 1060 675" stroke="#d4af5f" stroke-opacity="0.16" stroke-width="1.5" />
+  <path d="M620 675 C620 440, 1000 440, 1000 675" stroke="#d4af5f" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Pedestal -->
+  <ellipse cx="810" cy="528" rx="190" ry="28" fill="#050404" opacity="0.65" />
+  <rect x="650" y="492" width="320" height="120" rx="14" fill="url(#pedestal)" stroke="#d4af5f" stroke-opacity="0.22" />
+  <ellipse cx="810" cy="492" rx="160" ry="22" fill="#372f26" stroke="#e8c882" stroke-opacity="0.3" />
+
+  <!-- Delicate Hanging Necklace Chain -->
+  <path d="M705 70 C735 215, 885 215, 915 70" stroke="url(#goldMain)" stroke-width="3" fill="none" opacity="0.85" />
+  <circle cx="810" cy="182" r="14" fill="url(#goldMain)" />
+  <polygon points="810,169 819,179 815,193 805,193 801,179" fill="url(#diamondTop)" />
+
+  <!-- Hero Solitaire Ring -->
+  <g transform="translate(810, 365)">
+    <ellipse cx="0" cy="112" rx="82" ry="14" fill="#090807" opacity="0.55" />
+    <!-- Outer Gold Ring -->
+    <ellipse cx="0" cy="24" rx="86" ry="86" stroke="url(#goldMain)" stroke-width="18" fill="none" />
+    <ellipse cx="0" cy="24" rx="77" ry="77" stroke="#fbedc9" stroke-opacity="0.45" stroke-width="1.5" fill="none" />
+    <ellipse cx="0" cy="24" rx="95" ry="95" stroke="#7c591c" stroke-opacity="0.6" stroke-width="1.5" fill="none" />
+
+    <!-- Crown Setting -->
+    <path d="M-24 -56 L-12 -82 L12 -82 L24 -56 Z" fill="url(#goldBand)" />
+    <!-- Faceted Diamond -->
+    <polygon points="0,-118 32,-92 18,-68 -18,-68 -32,-92" fill="url(#diamondTop)" stroke="#ffffff" stroke-width="1.2" />
+    <polygon points="0,-118 14,-92 -14,-92" fill="#ffffff" opacity="0.85" />
+    <polygon points="-32,-92 -14,-92 -18,-68" fill="#dbe6f4" opacity="0.85" />
+    <polygon points="32,-92 14,-92 18,-68" fill="#cad8eb" opacity="0.85" />
+    <polygon points="-14,-92 14,-92 18,-68 -18,-68" fill="#f8fbff" opacity="0.7" />
+
+    <!-- Prongs -->
+    <circle cx="-22" cy="-76" r="4" fill="#faecc6" />
+    <circle cx="22" cy="-76" r="4" fill="#faecc6" />
+  </g>
+
+  <!-- Subtle Sparkle Accents -->
+  <path d="M920 225 L923 236 L934 239 L923 242 L920 253 L917 242 L906 239 L917 236 Z" fill="#f7e3b5" opacity="0.85" />
+  <path d="M675 305 L677 313 L685 315 L677 317 L675 325 L673 317 L665 315 L673 313 Z" fill="#f7e3b5" opacity="0.65" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="cBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f2ece1" />
+    </radialGradient>
+    <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faeac3" />
+      <stop offset="45%" stop-color="#d4a74e" />
+      <stop offset="100%" stop-color="#8b621a" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="36" fill="url(#cBg)" />
+  <ellipse cx="300" cy="465" rx="150" ry="20" fill="#cbbeaa" opacity="0.38" />
+  <!-- Upper Delicate Chain -->
+  <path d="M165 110 C205 270, 395 270, 435 110" stroke="url(#cg)" stroke-width="8" stroke-linecap="round" fill="none" />
+  <!-- Lower Herringbone Ribbon Chain -->
+  <path d="M125 145 C180 395, 420 395, 475 145" stroke="url(#cg)" stroke-width="20" stroke-linecap="round" fill="none" />
+  <path d="M135 152 C188 386, 412 386, 465 152" stroke="#fdf0cf" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.65" />
+  <!-- Medallion Charm -->
+  <circle cx="300" cy="240" r="24" fill="url(#cg)" stroke="#fff4d6" stroke-width="2" />
+  <path d="M300 227 L303 237 L313 240 L303 243 L300 253 L297 243 L287 240 L297 237 Z" fill="#ffffff" />
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="sBg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f2ece2" />
+    </radialGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faebc6" />
+      <stop offset="35%" stop-color="#d5ab57" />
+      <stop offset="70%" stop-color="#a17526" />
+      <stop offset="100%" stop-color="#f4da9c" />
+    </linearGradient>
+    <linearGradient id="dia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#e3ebf5" />
+      <stop offset="100%" stop-color="#b4c4d8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="36" fill="url(#sBg)" />
+  <ellipse cx="300" cy="462" rx="138" ry="20" fill="#cbbda7" opacity="0.45" />
+  <g transform="translate(300, 315)">
+    <ellipse cx="0" cy="24" rx="115" ry="115" stroke="url(#g1)" stroke-width="24" fill="none" />
+    <ellipse cx="0" cy="24" rx="103" ry="103" stroke="#fff3d4" stroke-opacity="0.65" stroke-width="2" fill="none" />
+    <path d="M-32 -86 L-16 -116 L16 -116 L32 -86 Z" fill="url(#g1)" />
+    <polygon points="0,-166 44,-128 24,-96 -24,-96 -44,-128" fill="url(#dia)" stroke="#95a7be" stroke-width="1.5" />
+    <polygon points="0,-166 19,-128 -19,-128" fill="#ffffff" />
+    <polygon points="-44,-128 -19,-128 -24,-96" fill="#d9e4f2" />
+    <polygon points="44,-128 19,-128 24,-96" fill="#c7d6ea" />
+    <circle cx="-30" cy="-108" r="5.5" fill="#faebc6" />
+    <circle cx="30" cy="-108" r="5.5" fill="#faebc6" />
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="rBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1ebe0" />
+    </radialGradient>
+    <linearGradient id="rgold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecc6" />
+      <stop offset="45%" stop-color="#d2a54e" />
+      <stop offset="100%" stop-color="#8b621a" />
+    </linearGradient>
+    <linearGradient id="emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34a88f" />
+      <stop offset="50%" stop-color="#0f5c4d" />
+      <stop offset="100%" stop-color="#07332a" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="36" fill="url(#rBg)" />
+  <!-- Necklace Chain -->
+  <path d="M180 75 C215 245, 385 245, 420 75" stroke="url(#rgold)" stroke-width="6" fill="none" />
+  <!-- Center Emerald Pendant -->
+  <g transform="translate(300, 260)">
+    <rect x="-36" y="-44" width="72" height="88" rx="14" fill="url(#rgold)" />
+    <rect x="-24" y="-32" width="48" height="64" rx="8" fill="url(#emerald)" stroke="#d9f4ec" stroke-width="1.5" />
+    <polygon points="-14,-20 14,-20 14,20 -14,20" fill="#238873" opacity="0.55" />
+  </g>
+  <!-- Matching Earrings Below -->
+  <g transform="translate(195, 420)">
+    <rect x="-24" y="-30" width="48" height="60" rx="10" fill="url(#rgold)" />
+    <rect x="-15" y="-21" width="30" height="42" rx="6" fill="url(#emerald)" />
+  </g>
+  <g transform="translate(405, 420)">
+    <rect x="-24" y="-30" width="48" height="60" rx="10" fill="url(#rgold)" />
+    <rect x="-15" y="-21" width="30" height="42" rx="6" fill="url(#emerald)" />
+  </g>
+</svg>

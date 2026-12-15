@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bgStone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191614" />
+      <stop offset="55%" stop-color="#28211b" />
+      <stop offset="100%" stop-color="#12100e" />
+    </linearGradient>
+    <linearGradient id="bangleGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae7ba" />
+      <stop offset="35%" stop-color="#d4aa57" />
+      <stop offset="70%" stop-color="#9e7226" />
+      <stop offset="100%" stop-color="#f2d594" />
+    </linearGradient>
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d5c9" />
+      <stop offset="45%" stop-color="#d49682" />
+      <stop offset="100%" stop-color="#a56754" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgStone)" />
+  <circle cx="840" cy="340" r="280" fill="#d4aa57" opacity="0.09" />
+
+  <!-- Travertine Cylinder Prop -->
+  <rect x="640" y="455" width="380" height="190" rx="22" fill="#322a22" stroke="#d4aa57" stroke-opacity="0.22" />
+  <ellipse cx="830" cy="455" rx="190" ry="26" fill="#43382d" />
+
+  <!-- Sculptural Gold Bangle 1 -->
+  <g transform="translate(800, 345) rotate(-14)">
+    <ellipse cx="0" cy="0" rx="128" ry="86" stroke="url(#bangleGold)" stroke-width="24" fill="none" />
+    <ellipse cx="0" cy="0" rx="116" ry="74" stroke="#fdf0cf" stroke-opacity="0.55" stroke-width="1.5" fill="none" />
+    <circle cx="95" cy="-54" r="5" fill="#ffffff" />
+    <circle cx="110" cy="-38" r="4" fill="#ffffff" opacity="0.85" />
+    <circle cx="120" cy="-19" r="4" fill="#ffffff" opacity="0.7" />
+  </g>
+
+  <!-- Sculptural Rose Gold Bangle 2 -->
+  <g transform="translate(865, 390) rotate(12)">
+    <ellipse cx="0" cy="0" rx="114" ry="76" stroke="url(#roseGold)" stroke-width="18" fill="none" />
+    <ellipse cx="0" cy="0" rx="105" ry="67" stroke="#fbe6df" stroke-opacity="0.5" stroke-width="1.2" fill="none" />
+  </g>
+
+  <!-- Herringbone Chain Curve -->
+  <path d="M580 510 C670 465, 760 540, 895 495 C965 470, 1020 495, 1070 520" stroke="url(#bangleGold)" stroke-width="9" stroke-linecap="round" fill="none" />
+  <path d="M580 510 C670 465, 760 540, 895 495 C965 470, 1020 495, 1070 520" stroke="#fff2d2" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.55" />
+</svg>

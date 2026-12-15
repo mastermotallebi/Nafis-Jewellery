@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f2ece2" />
+    </radialGradient>
+    <linearGradient id="boxDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221f1c" />
+      <stop offset="100%" stop-color="#11100e" />
+    </linearGradient>
+    <linearGradient id="boxGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faeac3" />
+      <stop offset="50%" stop-color="#cfa24a" />
+      <stop offset="100%" stop-color="#8a621b" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="36" fill="url(#gBg)" />
+  <ellipse cx="300" cy="485" rx="175" ry="22" fill="#cabda8" opacity="0.45" />
+  <!-- Luxury Velvet Box -->
+  <rect x="135" y="185" width="330" height="275" rx="26" fill="url(#boxDark)" stroke="url(#boxGold)" stroke-width="3" />
+  <rect x="165" y="215" width="270" height="215" rx="16" fill="#faf5ec" />
+  <!-- Delicate Anklet & Heart Charm -->
+  <path d="M210 265 C245 355, 355 355, 390 265" stroke="url(#boxGold)" stroke-width="5" fill="none" />
+  <circle cx="300" cy="338" r="18" fill="url(#boxGold)" />
+  <circle cx="300" cy="338" r="8" fill="#ffffff" />
+  <!-- Ribbon Accent -->
+  <line x1="165" y1="388" x2="435" y2="388" stroke="url(#boxGold)" stroke-width="2" stroke-opacity="0.5" />
+</svg>

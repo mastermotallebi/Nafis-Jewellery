@@ -1,0 +1,8 @@
+{
+  "name": "جواهری نفیس",
+  "description": "پیش‌نمایش فروشگاه اینترنتی جواهری نفیس— فروش آنلاین انواع طلا و جواهرات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
